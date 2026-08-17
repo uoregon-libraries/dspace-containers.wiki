@@ -3,8 +3,6 @@ Both systems have 8 vCPUs and 32 gigs of RAM. Ran k6 against a random list of pr
 ## DSpace 8
 
 ```
-
-
          /\      Grafana   /‾‾/
     /\  /  \     |\  __   /  /
    /  \/    \    | |/ /  /   ‾‾\
@@ -73,9 +71,6 @@ browse ✓ [======================================] 8 VUs  5m0s
 ## DSpace 9
 
 ```
-## k6, DS9, uss-lib-sbprod2
-
-
          /\      Grafana   /‾‾/
     /\  /  \     |\  __   /  /
    /  \/    \    | |/ /  /   ‾‾\
